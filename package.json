@@ -1,0 +1,8 @@
+{
+  "name": "songlist-tabs",
+  "private": true,
+  "devDependencies": {
+    "serverless": "^3.40.0",
+    "serverless-plugin-lambda-warmup": "^1.0.1"
+  }
+}
