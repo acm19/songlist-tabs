@@ -3,7 +3,7 @@ service: songlist-tabs
 provider:
   name: aws
   region: eu-west-1
-  runtime: java11
+  runtime: java21
 
 package:
   artifact: target/songlist-tabs-latest.jar
