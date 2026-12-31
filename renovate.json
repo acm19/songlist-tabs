@@ -4,5 +4,12 @@
     "group:all",
     ":disableDependencyDashboard",
     "schedule:monthly"
+  ],
+  "packageRules": [
+    {
+      "matchPackageNames": ["serverless"],
+      "allowedVersions": "<4.0.0",
+      "description": "Limit Serverless Framework to v3 since v4 requires authentication and a licence key"
+    }
   ]
 }
